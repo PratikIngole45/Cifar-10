@@ -1,0 +1,21 @@
+{
+  "epochs_trained": 20,
+  "final_train_accuracy": 0.8362888693809509,
+  "best_val_accuracy": 0.8388000130653381,
+  "test_loss": 0.5073938369750977,
+  "test_accuracy": 0.829200029373169,
+  "model_path": "cifar10_cnn.keras",
+  "curves_path": "training_curves.png",
+  "class_names": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ]
+}
